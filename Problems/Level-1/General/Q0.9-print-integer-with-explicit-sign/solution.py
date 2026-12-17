@@ -15,9 +15,9 @@ from typing import *
 import sys
 
 def main():
-    n=int(input())
-    print(f"{n:+d}")
-    pass
+   n=int(input())
+   print(f"{n:+d}")
+   pass
 
 if __name__ == '__main__':
     main()
