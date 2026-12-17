@@ -15,7 +15,7 @@ from typing import *
 import sys
 
 def main():
-    n=int(input ())
+    n=int(input())
     print(chr(n))
     pass
 
