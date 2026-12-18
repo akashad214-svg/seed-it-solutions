@@ -221,8 +221,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.4-print-literal-backslash",
       "lastSolvedAt": "2026-12-18T05:18:09.503Z"
+    },
+    "Q0.6": {
+      "questionId": "Q0.6",
+      "title": "Read and Print Character",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.6-read-and-print-character",
+      "lastSolvedAt": "2026-12-18T08:29:46.116Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T05:18:09.503Z"
+  "lastSynced": "2026-12-18T08:29:46.117Z"
 }
